@@ -3,7 +3,7 @@
 - **Fluxo:** Qualidade, segurança e publicação
 - **Tipo:** código | configuração | build
 - **Itens:** `TODO.md` › Qualidade › "Ícone adaptativo, splash screen API, nome do app, prints para a loja"
-- **Commits:** (preencher depois do commit)
+- **Commits:** `ace4fdd`
 
 ## Contexto
 Pedido do responsável em 2026-11-28: trocar o ícone do app (ainda o robô verde do modelo do Android Studio) pelo
