@@ -2,4 +2,6 @@
 <resources>
     <!-- Só o que a janela usa antes do Compose. Fonte: docs/design/cores.md (FMX). -->
     <color name="fundo_app">#FFF5F5F5</color>
+    <!-- Fundo da splash do sistema: o `background` do tema (claro #F5F5F5; o escuro em values-night). -->
+    <color name="fundo_splash">#FFF5F5F5</color>
 </resources>

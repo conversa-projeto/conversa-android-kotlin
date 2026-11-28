@@ -1023,6 +1023,8 @@
 - [ ] Manifest com as permissões mínimas: nada de `READ_MEDIA_*`, `SYSTEM_ALERT_WINDOW` ou `DISABLE_KEYGUARD`
 - [ ] Play Console: declarações de FGS (`phoneCall`, `microphone`, `camera`) e de full-screen intent
 - [ ] Ícone adaptativo, splash screen API, nome do app, prints para a loja
+  - [x] 🆕 Ícone da cabeça do papagaio (pedido de 2026-11-28): adaptativo com fundo, frente e monocromático (ícone temático do Android 13) em PNG por densidade, mais os legados `ic_launcher`/`ic_launcher_round`; splash do sistema só com o fundo do tema e o ícone parado, e a `TelaDeAbertura` (Compose) com a entrada do Lottie do ícone completo (2 s, uma vez); versão 3 / `2.0.1-teste`
+  - [ ] **Teste:** no celular, o ícone na tela inicial (redondo, quadrado e o temático), a abertura no tema claro e no escuro, e que link, notificação e "Compartilhar" vão direto ao app
 
 ---
 

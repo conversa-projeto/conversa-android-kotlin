@@ -29,7 +29,7 @@ Criado em 2026-11-02 (histórico `2026-11-02-02`).
 2.0.0-teste.1   a 1ª versão de teste dessa base
 2.0.0-teste.2   a 2ª ...
 ```
-- **A base mora no `versionName`** do [`app/build.gradle.kts`](../../app/build.gradle.kts), como `X.Y.Z-dev`. Ela sobe à mão, num commit, quando se quer começar outra série.
+- **A base mora no `versionName`** do [`app/build.gradle.kts`](../../app/build.gradle.kts), como `X.Y.Z-dev` (ou `X.Y.Z-teste`, como o `2.0.1-teste` de 2026-11-28; o script tira o sufixo igual). Ela sobe à mão, num commit, quando se quer começar outra série.
 - **O `-teste.N` não vai para o git.** O script o passa ao Gradle por `-Pconversa.versao=2.0.0-teste.1`, que troca o `versionName` só nessa compilação. Soltar uma versão não pede commit.
 - **O N se conta sozinho:** é o maior `v<base>-teste.N` que já existe no GitHub, mais um. Apagar um release não reaproveita o número.
 - **O `versionCode` continua 2.** O Android instala por cima com o mesmo código. Com códigos crescentes, o `adb install -r` do build de sempre passaria a ser recusado como rebaixamento depois de uma versão de teste.

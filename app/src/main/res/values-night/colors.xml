@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash do sistema no modo escuro: o `background` do tema escuro (escuro.pss `fundo`, docs/design/cores.md). -->
+    <color name="fundo_splash">#FF323232</color>
+</resources>

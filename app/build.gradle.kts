@@ -11,9 +11,9 @@ android {
     defaultConfig {
         // Mantido igual ao app legado para atualizar por cima do instalado (ADR 0001).
         applicationId = "com.conversa.conversa"
-        versionCode = 2
-        versionName = "2.0.0-dev"
-        // A versão de teste do GitHub (publicar.ps1) troca o "-dev" pelo "-teste.N".
+        versionCode = 3
+        versionName = "2.0.1-teste"
+        // A versão de teste do GitHub (publicar.ps1) troca o "-dev" ou o "-teste" pelo "-teste.N".
         providers.gradleProperty("conversa.versao").orNull?.let { versionName = it }
     }
 
@@ -72,6 +72,7 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.splashscreen)
+    implementation(libs.lottie.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.navigation.compose)

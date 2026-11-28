@@ -5,9 +5,10 @@
         <item name="android:windowBackground">@color/fundo_app</item>
     </style>
 
-    <!-- Splash (androidx.core.splashscreen) -->
+    <!-- Splash do sistema (androidx.core.splashscreen): só o fundo e o ícone da cabeça, parado.
+         A animação (Lottie) é a TelaDeAbertura, em Compose, logo depois. -->
     <style name="Theme.Conversa.Inicial" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/fundo_app</item>
+        <item name="windowSplashScreenBackground">@color/fundo_splash</item>
         <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
         <item name="postSplashScreenTheme">@style/Theme.Conversa</item>
     </style>

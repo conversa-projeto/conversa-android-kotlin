@@ -12,7 +12,7 @@
    1. confere as ferramentas: git, o gh logado, o JDK do Android Studio e o SDK;
    2. escolhe o commit: o ramo que está NO GITHUB (origin/reescrita). O ensaio
       usa o commit daqui (HEAD), para provar a mudança antes de enviá-la;
-   3. a versão: a do versionName desse commit, sem o "-dev", + "-teste.N",
+   3. a versão: a do versionName desse commit, sem o "-dev" (ou "-teste"), + "-teste.N",
       com o N seguinte ao maior que já existe no GitHub — 2.0.0-teste.1, .2, ...;
    4. uma CÓPIA LIMPA desse commit em build\publicar. Mudança sem commit
       nesta pasta, de quem for, não entra no APK;
@@ -142,7 +142,7 @@ try {
     $nome = $null
     foreach ($l in $gradleApp) { if ($l -match '^\s*versionName = "([^"]+)"') { $nome = $Matches[1]; break } }
     if (-not $nome) { Parar 'não achei a linha versionName do app/build.gradle.kts.' }
-    if ($nome -notmatch '^(\d+\.\d+\.\d+)(-dev)?$') { Parar "o versionName diz $nome; ele guarda X.Y.Z-dev, e o -teste.N quem põe é este script (§2)." }
+    if ($nome -notmatch '^(\d+\.\d+\.\d+)(-dev|-teste)?$') { Parar "o versionName diz $nome; ele guarda X.Y.Z-dev (ou X.Y.Z-teste), e o -teste.N quem põe é este script (§2)." }
     $base = $Matches[1]
     $n = 0
     $padrao = 'refs/tags/v' + [regex]::Escape($base) + '-teste\.(\d+)$'
